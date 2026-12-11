@@ -19,7 +19,7 @@ tool recovers it. No outside audio or video is used anywhere in this repo.
 
 ## Install
 
-Needs Python 3.9 or newer and `ffmpeg` / `ffprobe` on your PATH.
+Needs Python 3.10 or newer and `ffmpeg` / `ffprobe` on your PATH.
 
 ```bash
 git clone <this repo>

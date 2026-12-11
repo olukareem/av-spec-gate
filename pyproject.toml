@@ -9,7 +9,7 @@ description = "Check audio and video files against delivery specs (loudness, tru
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Olu Kareem"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.21", "PyYAML>=5.4"]
 classifiers = [
     "License :: OSI Approved :: MIT License",
