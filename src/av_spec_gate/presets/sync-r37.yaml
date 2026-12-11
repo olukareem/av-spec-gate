@@ -1,0 +1,12 @@
+name: sync-r37
+description: A/V sync on a flash and beep pattern, EBU R37 limits (+40 ms early / 60 ms late)
+sources:
+  - >-
+    EBU Technical Recommendation R37-2007, Table 1: end to end, sound before picture
+    no more than 40 ms, sound after picture no more than 60 ms. R37 also describes the
+    flash (one frame of peak white) and blip (1 kHz tone of the same length) markers
+    this tool's test pattern uses.
+sync:
+  audio_lead_ms: {max: 40.0}
+  audio_lag_ms: {max: 60.0}
+  drift_ms: {max: 20.0}  # tool default, not part of R37

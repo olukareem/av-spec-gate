@@ -1,0 +1,9 @@
+name: tone-1k
+description: 1 kHz sine test tone, THD+N at or below 0.1 %
+sources:
+  - >-
+    The 0.1 % limit is a tool default for a clean digital signal path, not a value from
+    a published standard.
+audio:
+  thd_n_percent: {max: 0.1, fundamental_hz: 1000}
+  clipped_runs: {max: 0}

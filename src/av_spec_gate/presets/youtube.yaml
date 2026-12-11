@@ -1,0 +1,17 @@
+name: youtube
+description: Streaming upload, -14 LUFS integrated, -1 dBTP true peak
+sources:
+  - >-
+    -14 LUFS: the playback reference level YouTube normalizes loud uploads down to.
+    YouTube does not publish an official number; -14 LUFS is the value found by
+    independent measurement since 2019. Quieter uploads are not turned up.
+  - >-
+    -1 dBTP: AES TD1008 recommends a maximum true peak of -1 dBTP for audio that will
+    be lossy-encoded for streaming. It is also the EBU R 128 production maximum.
+audio:
+  integrated_lufs: {target: -14.0, tolerance: 1.0}  # tolerance is a tool default
+  true_peak_dbtp: {max: -1.0}
+  # The gates below are tool defaults, not part of any source above.
+  clipped_runs: {max: 0}
+  dc_offset_dbfs: {max: -50.0}
+  stereo_correlation: {min: 0.0}

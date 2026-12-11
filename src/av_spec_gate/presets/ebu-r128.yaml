@@ -1,0 +1,15 @@
+name: ebu-r128
+description: EBU R 128 broadcast, -23.0 LUFS +/- 0.2 LU (QC), -1 dBTP
+sources:
+  - >-
+    EBU R 128 (version 5, November 2023), items h, i and m: programme loudness
+    normalized to a target of -23.0 LUFS; a tolerance of +/- 0.2 LU is allowed in
+    quality control to account for measurement error; +/- 1.0 LU is permitted only where
+    the target is not practically achievable (for example live programmes); maximum
+    true peak -1 dBTP measured per ITU-R BS.1770 and EBU Tech 3341.
+audio:
+  integrated_lufs: {target: -23.0, tolerance: 0.2}  # use tolerance 1.0 for live content
+  true_peak_dbtp: {max: -1.0}
+  # The gates below are tool defaults, not part of the source above.
+  clipped_runs: {max: 0}
+  dc_offset_dbfs: {max: -50.0}

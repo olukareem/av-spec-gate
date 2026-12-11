@@ -1,0 +1,13 @@
+name: podcast
+description: Podcast episode, -16 LKFS +/- 1 dB, -1 dBTP true peak
+sources:
+  - >-
+    Apple Podcasts audio requirements (podcasters.apple.com, support article 893):
+    loudness around -16 dB LKFS with a +/- 1 dB tolerance, true peak not above -1 dBFS,
+    measured per ITU-R BS.1770.
+audio:
+  integrated_lufs: {target: -16.0, tolerance: 1.0}
+  true_peak_dbtp: {max: -1.0}
+  # The gates below are tool defaults, not part of the source above.
+  clipped_runs: {max: 0}
+  dc_offset_dbfs: {max: -50.0}

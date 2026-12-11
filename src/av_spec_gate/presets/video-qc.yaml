@@ -1,0 +1,13 @@
+name: video-qc
+description: Video defects (black, freeze) and, with --reference, PSNR/SSIM/VMAF
+sources:
+  - >-
+    All limits here are tool defaults chosen as starting points, not values from a
+    published standard. Tune them to your content: an intended fade to black or a
+    held title card will trip the black and freeze gates.
+video:
+  black_segment_s: {max: 0.5}
+  freeze_segment_s: {max: 1.0}
+  psnr_db: {min: 35.0}
+  ssim: {min: 0.95}
+  vmaf: {min: 80.0}

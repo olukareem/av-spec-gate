@@ -1,0 +1,15 @@
+name: atsc-a85
+description: ATSC A/85 (US broadcast), -24 LKFS +/- 2 dB, -2 dBTP
+sources:
+  - >-
+    ATSC A/85 values as tabulated in ITU-R Report BS.2434-2018, Table 2 (North
+    America): integrated loudness -24 +/- 2 LKFS, maximum true peak -2 dB TP.
+    A/85 recommends measuring the anchor element (usually dialogue); this tool measures
+    the full mix, which A/85 permits only when the anchor cannot be isolated.
+    A newer edition, A/85:2026-07, exists; check it against your delivery contract.
+audio:
+  integrated_lufs: {target: -24.0, tolerance: 2.0}
+  true_peak_dbtp: {max: -2.0}
+  # The gates below are tool defaults, not part of the source above.
+  clipped_runs: {max: 0}
+  dc_offset_dbfs: {max: -50.0}
